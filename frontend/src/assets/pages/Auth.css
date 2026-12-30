@@ -1,0 +1,263 @@
+
+.auth-page {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: #07130f;
+}
+
+.auth-left {
+  padding: 45px 9%;
+  background: radial-gradient(circle at 50% 60%, #194c31, #07130f 75%);
+}
+
+.auth-logo, .register-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #39df88;
+  font-size: 24px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.auth-message {
+  max-width: 500px;
+  margin: 130px auto 0;
+}
+
+.auth-tag, .welcome {
+  color: #39df88;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.auth-message h1 {
+  font-size: 49px;
+  margin-top: 22px;
+  line-height: 1.2;
+}
+
+.auth-message h1 span {
+  display: block;
+  color: #39df88;
+}
+
+.auth-message p {
+  color: #b4c9bd;
+  line-height: 1.8;
+  margin-top: 20px;
+}
+
+.auth-illustration {
+  height: 220px;
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #39df88;
+  position: relative;
+}
+
+.auth-circle {
+  position: absolute;
+  width: 180px;
+  height: 180px;
+  border: 1px solid #39df8855;
+  border-radius: 50%;
+  z-index: 0;
+}
+
+.auth-security {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #39df88;
+  font-size: 13px;
+}
+
+.auth-right {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 35px;
+}
+
+.login-box {
+  width: 100%;
+  max-width: 420px;
+}
+
+.login-box h2, .register-card h1 {
+  font-size: 36px;
+  margin-top: 14px;
+}
+
+.login-description, .register-card > p {
+  color: #a8bdb0;
+  margin: 12px 0 35px;
+}
+
+.login-box form, .register-card form {
+  display: flex;
+  flex-direction: column;
+}
+
+.login-box form > label, .register-card form > label {
+  color: #d5e5da;
+  margin: 18px 0 10px;
+  font-size: 14px;
+}
+
+.input-wrapper {
+  height: 54px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 15px;
+  border: 1px solid #294b37;
+  border-radius: 8px;
+  background: #102219;
+  color: #39df88;
+}
+
+.input-wrapper:focus-within {
+  border-color: #39df88;
+}
+
+.input-wrapper input {
+  flex: 1;
+  min-width: 0;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: white;
+  font-size: 14px;
+}
+
+.input-wrapper input::placeholder {
+  color: #789080;
+}
+
+.eye-button {
+  background: transparent;
+  border: none;
+  color: #a8bdb0;
+}
+
+.login-options {
+  display: flex;
+  justify-content: space-between;
+  margin: 22px 0;
+  font-size: 12px;
+  color: #a8bdb0;
+}
+
+.login-options a, .signup-text a {
+  color: #39df88;
+  text-decoration: none;
+}
+
+.remember {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.signin-button {
+  height: 52px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #27cc79;
+  color: #07130f;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.signup-text {
+  text-align: center;
+  margin-top: 30px;
+  color: #a8bdb0;
+  font-size: 13px;
+}
+
+.auth-footer {
+  text-align: center;
+  color: #647e6c;
+  margin-top: 55px;
+  font-size: 11px;
+}
+
+.register-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+  background: radial-gradient(circle at center, #173c28, #07130f 75%);
+}
+
+.register-card {
+  width: 100%;
+  max-width: 470px;
+  padding: 45px;
+  background: #0d2016;
+  border: 1px solid #294b37;
+  border-radius: 16px;
+}
+
+.register-logo {
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.register-card .welcome {
+  display: block;
+  text-align: center;
+}
+
+.register-card h1, .register-card > p {
+  text-align: center;
+}
+
+.register-card .signin-button {
+  margin-top: 30px;
+}
+
+.mobile-logo {
+  display: none;
+}
+
+@media(max-width: 800px) {
+  .auth-page {
+    grid-template-columns: 1fr;
+  }
+
+  .auth-left {
+    display: none;
+  }
+
+  .auth-right {
+    min-height: 100vh;
+    padding: 25px;
+  }
+
+  .mobile-logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    color: #39df88;
+    font-size: 23px;
+    font-weight: 800;
+    margin-bottom: 50px;
+  }
+
+  .register-card {
+    padding: 30px 22px;
+  }
+}
