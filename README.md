@@ -36,7 +36,7 @@ The platform aims to provide a digital solution for managing electronic waste an
 1. Clone the repository:
 
    ```bash
-   git clone YOUR_GITHUB_REPOSITORY_URL
+   git clone https://github.com/dinesh-m02/INTELLIGENT-EWASTE-PLATFORM
    ```
 
 2. Open the project folder:
